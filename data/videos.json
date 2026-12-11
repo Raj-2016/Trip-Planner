@@ -1,0 +1,95 @@
+{
+  "_howto": "Add one entry per video: {\"placeName\": \"Exact name as shown on Google Maps\", \"url\": \"https://www.tiktok.com/@creator/video/123... or https://www.instagram.com/reel/ABC123/\"}. placeName matching ignores case and punctuation. Optionally add \"placeId\" (Google place ID) for an exact match.",
+  "videos": [
+    {
+      "placeName": "Beatnik On The River",
+      "url": "https://www.tiktok.com/@jojoonthego01/video/7620567348067454222",
+      "author": "@jojoonthego01"
+    },
+    {
+      "placeName": "Gibson's Italia",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "The Alston",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Swift & Sons",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Dēliz Italian Steakhouse",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Ciccio Mio",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Trivoli Tavern",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Obelix",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Monteverde",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Middle Brow",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "YooYee",
+      "url": "https://www.tiktok.com/@aroro_3/photo/7628640543186226454",
+      "author": "@aroro_3",
+      "caption": "10 Chicago restaurants worth booking"
+    },
+    {
+      "placeName": "Tarra",
+      "url": "https://www.instagram.com/p/DctVLZ1x7ce/",
+      "author": "@karinasipsanddips"
+    },
+    {
+      "placeName": "Aba",
+      "url": "https://www.instagram.com/p/De5DQw4BfGY/",
+      "author": "@trayofcravings"
+    },
+    {
+      "placeName": "Bavette's Bar & Boeuf",
+      "url": "https://www.instagram.com/p/DM0KhfsOExF/",
+      "author": "@tablefor2twincities"
+    },
+    {
+      "placeName": "Nadu",
+      "url": "https://www.instagram.com/p/DRC33cOj9uo/",
+      "author": "@naduchicago"
+    },
+    {
+      "placeName": "Torali",
+      "url": "https://www.instagram.com/p/DdUstYZjfXj/",
+      "author": "@chicago_gourmet"
+    }
+  ]
+}

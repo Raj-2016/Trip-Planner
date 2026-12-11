@@ -1,0 +1,986 @@
+{
+  "_howto": "Our own curated Chicagoland picks, written in our own words. Never paste text from review sites; link to them in reviewLinks instead, e.g. {\"label\": \"The Infatuation review\", \"url\": \"https://...\"}. 'area' must match an area in the form (or 'Other Chicago neighborhoods'). 'tags' use the form's interest names. Run `npm run resolve-picks` after adding entries to fill in placeId and catch closed places.",
+  "updated": "2026-12-11",
+  "picks": [
+    {
+      "name": "Au Cheval",
+      "query": "Au Cheval 800 W Randolph St Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "Burgers & diner",
+      "price": "$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [],
+      "note": "The double cheeseburger people happily wait for. Go early or late to skip the longest lines.",
+      "reviewLinks": [],
+      "placeId": "ChIJ78NyRsUsDogR6AqyYoPrts4"
+    },
+    {
+      "name": "Pequod's Pizza",
+      "query": "Pequod's Pizza 2207 N Clybourn Ave Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "food",
+      "cuisine": "Pan pizza",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Family & kids"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Pan pizza ringed with a crispy, caramelized cheese crust; a local favorite over the tourist deep-dish spots.",
+      "reviewLinks": [],
+      "placeId": "ChIJQ6vcPuTSD4gRTbyKKQufF_o"
+    },
+    {
+      "name": "Lou Malnati's Pizzeria",
+      "query": "Lou Malnati's Pizzeria 439 N Wells St Chicago",
+      "area": "River North & Streeterville",
+      "kind": "food",
+      "cuisine": "Deep-dish pizza",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Family & kids"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Buttery-crust deep dish; a reliable first taste of Chicago pizza, and easy with kids.",
+      "reviewLinks": [],
+      "placeId": "ChIJNUoDqLYsDogRG8jygr_J23U"
+    },
+    {
+      "name": "Al's #1 Italian Beef",
+      "query": "Al's #1 Italian Beef 1079 W Taylor St Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "food",
+      "cuisine": "Italian beef",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "History"
+      ],
+      "dietary": [],
+      "note": "The original Taylor Street beef stand. Order it dipped with hot giardiniera.",
+      "reviewLinks": [],
+      "placeId": "ChIJ6SVtkeMsDogRhrNdhkJarlY"
+    },
+    {
+      "name": "Johnnie's Beef",
+      "query": "Johnnie's Beef 7500 W North Ave Elmwood Park",
+      "area": "Western suburbs (Oak Park, Naperville, Hinsdale)",
+      "kind": "food",
+      "cuisine": "Italian beef",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "Hidden gems"
+      ],
+      "dietary": [],
+      "note": "Old-school suburban beef stand; finish with a lemon Italian ice.",
+      "reviewLinks": [],
+      "placeId": "ChIJkfcjgCjLD4gRHkbDMGDpTMI"
+    },
+    {
+      "name": "Superdawg Drive-In",
+      "query": "Superdawg Drive-In 6363 N Milwaukee Ave Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "food",
+      "cuisine": "Hot dogs",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "Family & kids",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Retro drive-in with carhop service and giant hot-dog mascots on the roof. A hit with kids.",
+      "reviewLinks": [],
+      "placeId": "ChIJcWh97kfJD4gR9zRthArTV6A"
+    },
+    {
+      "name": "Kasama",
+      "query": "Kasama 1001 N Winchester Ave Chicago",
+      "area": "Wicker Park, Bucktown & Logan Square",
+      "kind": "food",
+      "cuisine": "Filipino bakery & breakfast",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Coffee & bakeries"
+      ],
+      "dietary": [],
+      "note": "Filipino bakery and café by day; the pastries and breakfast sandwiches are the draw.",
+      "reviewLinks": [],
+      "placeId": "ChIJccHhHs3TD4gRxVcCWUh7-xQ"
+    },
+    {
+      "name": "Girl & the Goat",
+      "query": "Girl & the Goat 809 W Randolph St Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "New American",
+      "price": "$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Bold, shareable plates in a buzzy room. A go-to for a lively dinner; reserve ahead.",
+      "reviewLinks": [],
+      "placeId": "ChIJs8mbNsUsDogRUnpg-b_IK5E"
+    },
+    {
+      "name": "avec",
+      "query": "avec 615 W Randolph St Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "Mediterranean",
+      "price": "$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [],
+      "note": "Communal tables, wood-oven Mediterranean plates and the famous chorizo-stuffed dates.",
+      "reviewLinks": [],
+      "placeId": "ChIJNYrg38UsDogRP1lxJuC05hw"
+    },
+    {
+      "name": "The Publican",
+      "query": "The Publican 837 W Fulton Market Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "Pork, oysters & beer",
+      "price": "$$$",
+      "tags": [
+        "Food & drink",
+        "Breweries"
+      ],
+      "dietary": [],
+      "note": "Beer-hall-style room built around pork, oysters and farm produce. Great for brunch too.",
+      "reviewLinks": [],
+      "placeId": "ChIJjTtBFNAsDogR8QDi0-RQXBk"
+    },
+    {
+      "name": "Monteverde",
+      "query": "Monteverde 1020 W Madison St Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "Italian & handmade pasta",
+      "price": "$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Handmade pasta made in view of the dining room. Reservations go fast.",
+      "reviewLinks": [],
+      "placeId": "ChIJMViM4dssDogRdmIJH2z_Q10"
+    },
+    {
+      "name": "Alinea",
+      "query": "Alinea 1723 N Halsted St Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "food",
+      "cuisine": "Tasting menu",
+      "price": "$$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [],
+      "note": "Theatrical multi-course tasting menu for a true once-in-a-lifetime splurge.",
+      "reviewLinks": [],
+      "placeId": "ChIJuyI60yLTD4gROwTWENq1He0"
+    },
+    {
+      "name": "Lula Cafe",
+      "query": "Lula Cafe 2537 N Kedzie Blvd Chicago",
+      "area": "Wicker Park, Bucktown & Logan Square",
+      "kind": "food",
+      "cuisine": "Seasonal American",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Coffee & bakeries"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Logan Square favorite for seasonal brunch and dinner with plenty of vegetable-forward dishes.",
+      "reviewLinks": [],
+      "placeId": "ChIJ-7r5qHrND4gRgmIpiTEL5Nk"
+    },
+    {
+      "name": "Kuma's Corner",
+      "query": "Kuma's Corner 2900 W Belmont Ave Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "food",
+      "cuisine": "Burgers",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Heavy-metal bar serving huge, over-the-top burgers. Loud in the best way.",
+      "reviewLinks": [],
+      "placeId": "ChIJL-UoG4HND4gRceAwWwZsgso"
+    },
+    {
+      "name": "Big Star",
+      "query": "Big Star 1531 N Damen Ave Chicago",
+      "area": "Wicker Park, Bucktown & Logan Square",
+      "kind": "food",
+      "cuisine": "Tacos",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Tacos and whiskey with a big, busy patio in the middle of Wicker Park.",
+      "reviewLinks": [],
+      "placeId": "ChIJwwvDb8fSD4gRb54qO3OOpVA"
+    },
+    {
+      "name": "Carnitas Uruapan",
+      "query": "Carnitas Uruapan 1725 W 18th St Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "food",
+      "cuisine": "Mexican carnitas",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "Hidden gems"
+      ],
+      "dietary": [],
+      "note": "A Pilsen institution selling carnitas by the pound with tortillas and salsas.",
+      "reviewLinks": [],
+      "placeId": "ChIJ9eemRwgtDogR_EsmnDF1M4E"
+    },
+    {
+      "name": "Birrieria Zaragoza",
+      "query": "Birrieria Zaragoza 4852 S Pulaski Rd Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "food",
+      "cuisine": "Mexican birria",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "Hidden gems"
+      ],
+      "dietary": [],
+      "note": "Family-run spot devoted to goat birria. Worth the trip to the Southwest Side.",
+      "reviewLinks": [],
+      "placeId": "ChIJ914hMQAxDogRhC6d8qpjHxk"
+    },
+    {
+      "name": "Lao Sze Chuan",
+      "query": "Lao Sze Chuan 2172 S Archer Ave Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "food",
+      "cuisine": "Sichuan",
+      "price": "$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Fiery Sichuan classics in Chinatown. Best with a group so you can share.",
+      "reviewLinks": [],
+      "placeId": "ChIJvbgep2EsDogR6A601lrlnYg"
+    },
+    {
+      "name": "MingHin Cuisine",
+      "query": "MingHin Cuisine 2168 S Archer Ave Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "food",
+      "cuisine": "Dim sum",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Big, bustling dim sum hall in Chinatown that works well for families.",
+      "reviewLinks": [],
+      "placeId": "ChIJe19TdGEsDogRnqHzxT0P3PU"
+    },
+    {
+      "name": "Valois Restaurant",
+      "query": "Valois Restaurant 1518 E 53rd St Chicago",
+      "area": "Hyde Park & South Side",
+      "kind": "food",
+      "cuisine": "Cafeteria breakfast",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "History",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Old-school cafeteria breakfast beloved by Hyde Park regulars.",
+      "reviewLinks": [],
+      "placeId": "ChIJwx63BHIpDogRd9-Kwp9TAj8"
+    },
+    {
+      "name": "Virtue Restaurant",
+      "query": "Virtue Restaurant 1462 E 53rd St Chicago",
+      "area": "Hyde Park & South Side",
+      "kind": "food",
+      "cuisine": "Southern",
+      "price": "$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [],
+      "note": "Refined Southern cooking in Hyde Park; great for a special dinner.",
+      "reviewLinks": [],
+      "placeId": "ChIJdQBzqFMpDogRblcUhYQDPu0"
+    },
+    {
+      "name": "Manny's Cafeteria & Delicatessen",
+      "query": "Manny's Cafeteria & Delicatessen 1141 S Jefferson St Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "food",
+      "cuisine": "Jewish deli",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Classic cafeteria-line deli known for towering corned beef sandwiches.",
+      "reviewLinks": [],
+      "placeId": "ChIJHUgwtu0sDogR1e1GW8Y73QI"
+    },
+    {
+      "name": "Green Street Smoked Meats",
+      "query": "Green Street Smoked Meats 112 N Green St Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "Texas BBQ",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Texas-style barbecue in a warehouse space tucked down an alley.",
+      "reviewLinks": [],
+      "placeId": "ChIJg-wR2tosDogRxibEiu_r74A"
+    },
+    {
+      "name": "Ann Sather",
+      "query": "Ann Sather 909 W Belmont Ave Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "food",
+      "cuisine": "Swedish breakfast",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Coffee & bakeries",
+        "Family & kids"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Swedish breakfasts and the famous oversized cinnamon rolls.",
+      "reviewLinks": [],
+      "placeId": "ChIJww-SCojRD4gRySzeS17Qlxs"
+    },
+    {
+      "name": "The Chicago Diner",
+      "query": "The Chicago Diner 3411 N Halsted St Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "food",
+      "cuisine": "Vegetarian diner",
+      "price": "$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "note": "All-vegetarian comfort food and vegan milkshakes; a Lakeview staple for decades.",
+      "reviewLinks": [],
+      "placeId": "ChIJL4Illa_TD4gRgIGc4TYXoD8"
+    },
+    {
+      "name": "Sabri Nihari",
+      "query": "Sabri Nihari 2502 W Devon Ave Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "food",
+      "cuisine": "Pakistani",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Hidden gems"
+      ],
+      "dietary": [
+        "Halal"
+      ],
+      "note": "Devon Avenue favorite for nihari and grilled meats.",
+      "reviewLinks": [],
+      "placeId": "ChIJFVZR1t3RD4gRVvYqcGhnaxw"
+    },
+    {
+      "name": "Bob Chinn's Crab House",
+      "query": "Bob Chinn's Crab House 393 S Milwaukee Ave Wheeling",
+      "area": "Northwest suburbs (Schaumburg, Arlington Heights, Vernon Hills)",
+      "kind": "food",
+      "cuisine": "Seafood",
+      "price": "$$$",
+      "tags": [
+        "Food & drink",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Huge, high-energy seafood hall famous for crab legs and garlic rolls.",
+      "reviewLinks": [],
+      "placeId": "ChIJxzYT3C25D4gRA-kP_jJsrx4"
+    },
+    {
+      "name": "Gene & Jude's",
+      "query": "Gene & Jude's 2720 N River Rd River Grove",
+      "area": "Western suburbs (Oak Park, Naperville, Hinsdale)",
+      "kind": "food",
+      "cuisine": "Hot dogs",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "History"
+      ],
+      "dietary": [],
+      "note": "No-frills stand where the hot dogs come buried in fries. Don't ask for ketchup.",
+      "reviewLinks": [],
+      "placeId": "ChIJy6-ROYXKD4gRFWYd6OmUGv0"
+    },
+    {
+      "name": "Walker Bros. The Original Pancake House",
+      "query": "Walker Bros Original Pancake House 153 Green Bay Rd Wilmette",
+      "area": "North Shore (Evanston, Wilmette, Highland Park)",
+      "kind": "food",
+      "cuisine": "Breakfast",
+      "price": "$$",
+      "tags": [
+        "Food & drink",
+        "Family & kids"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "North Shore family breakfast spot best known for its baked apple pancake.",
+      "reviewLinks": [],
+      "placeId": "ChIJYQunMUnFD4gRpEDm6SklnmA"
+    },
+    {
+      "name": "Mitsuwa Marketplace",
+      "query": "Mitsuwa Marketplace 100 E Algonquin Rd Arlington Heights",
+      "area": "Northwest suburbs (Schaumburg, Arlington Heights, Vernon Hills)",
+      "kind": "food",
+      "cuisine": "Japanese food hall",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "Family & kids",
+        "Shopping"
+      ],
+      "dietary": [],
+      "note": "Japanese supermarket with a food court: ramen, a bakery and snacks to browse.",
+      "reviewLinks": [],
+      "placeId": "ChIJswmecmawD4gRfGTB2Kknz-0"
+    },
+    {
+      "name": "Edzo's Burger Shop",
+      "query": "Edzo's Burger Shop Evanston",
+      "area": "North Shore (Evanston, Wilmette, Highland Park)",
+      "kind": "food",
+      "cuisine": "Burgers",
+      "price": "$",
+      "tags": [
+        "Food & drink",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Griddled burgers and creative milkshakes near Northwestern.",
+      "reviewLinks": [],
+      "placeId": "ChIJEf4ZMAzQD4gRNua2_5rgm4g"
+    },
+    {
+      "name": "The Violet Hour",
+      "query": "The Violet Hour 1520 N Damen Ave Chicago",
+      "area": "Wicker Park, Bucktown & Logan Square",
+      "kind": "nightlife",
+      "cuisine": "Cocktail bar",
+      "price": "$$$",
+      "tags": [
+        "Nightlife",
+        "Hidden gems"
+      ],
+      "dietary": [],
+      "note": "Unmarked-door cocktail lounge with meticulous drinks and a strict no-phone-calls vibe.",
+      "reviewLinks": [],
+      "placeId": "ChIJzT24C6XTD4gRirYEQpYKUH4"
+    },
+    {
+      "name": "Green Mill Cocktail Lounge",
+      "query": "Green Mill Cocktail Lounge 4802 N Broadway Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "nightlife",
+      "cuisine": "Jazz club",
+      "price": "$$",
+      "tags": [
+        "Live music",
+        "Nightlife",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Prohibition-era jazz lounge in Uptown with live music most nights.",
+      "reviewLinks": [],
+      "placeId": "ChIJ5ywykizSD4gRX8IVtWSf3OI"
+    },
+    {
+      "name": "Kingston Mines",
+      "query": "Kingston Mines 2548 N Halsted St Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "nightlife",
+      "cuisine": "Blues club",
+      "price": "$$",
+      "tags": [
+        "Live music",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Two stages of Chicago blues that run late into the night.",
+      "reviewLinks": [],
+      "placeId": "ChIJ8b-ckQXTD4gRSiZPBswZmnE"
+    },
+    {
+      "name": "Buddy Guy's Legends",
+      "query": "Buddy Guy's Legends 700 S Wabash Ave Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "nightlife",
+      "cuisine": "Blues club",
+      "price": "$$",
+      "tags": [
+        "Live music",
+        "Nightlife",
+        "History"
+      ],
+      "dietary": [],
+      "note": "South Loop blues club owned by the legend himself.",
+      "reviewLinks": [],
+      "placeId": "ChIJdUU4_5gsDogRFWnSasIW-uA"
+    },
+    {
+      "name": "The Second City",
+      "query": "The Second City 1616 N Wells St Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "activity",
+      "cuisine": "Improv comedy",
+      "price": "$$",
+      "tags": [
+        "Comedy & theater",
+        "Nightlife",
+        "History"
+      ],
+      "dietary": [],
+      "note": "The improv theater that launched generations of comedy stars. Book shows ahead.",
+      "reviewLinks": [],
+      "placeId": "ChIJ5SEcRADTD4gRl71n7KdOU1M"
+    },
+    {
+      "name": "Revolution Brewing Taproom",
+      "query": "Revolution Brewing Brewery & Taproom Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "nightlife",
+      "cuisine": "Brewpub",
+      "price": "$$",
+      "tags": [
+        "Breweries"
+      ],
+      "dietary": [],
+      "note": "The brewery's own taproom, with a long tap list straight from the source. (The Logan Square brewpub has closed.)",
+      "reviewLinks": [],
+      "placeId": "ChIJfdLUU5vND4gRCwLzlxJQN00"
+    },
+    {
+      "name": "Half Acre Beer Company",
+      "query": "Half Acre Beer Company 2050 W Balmoral Ave Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "nightlife",
+      "cuisine": "Brewery taproom",
+      "price": "$$",
+      "tags": [
+        "Breweries"
+      ],
+      "dietary": [],
+      "note": "Local craft brewery with a roomy, relaxed taproom.",
+      "reviewLinks": [],
+      "placeId": "ChIJ_aJobfTRD4gRegv9Ifo5RXo"
+    },
+    {
+      "name": "Art Institute of Chicago",
+      "query": "Art Institute of Chicago 111 S Michigan Ave",
+      "area": "Downtown / The Loop",
+      "kind": "sight",
+      "cuisine": "Art museum",
+      "price": "",
+      "tags": [
+        "Art & museums",
+        "Architecture",
+        "History"
+      ],
+      "dietary": [],
+      "note": "World-class art museum. Don't miss the Modern Wing and the Thorne Miniature Rooms.",
+      "reviewLinks": [],
+      "placeId": "ChIJlUbZ4qMsDogR3tCinMzzKUg"
+    },
+    {
+      "name": "Chicago Architecture Center River Cruise",
+      "query": "Chicago Architecture Center River Cruise aboard Chicago's First Lady",
+      "area": "River North & Streeterville",
+      "kind": "activity",
+      "cuisine": "Architecture boat tour",
+      "price": "",
+      "tags": [
+        "Architecture",
+        "History"
+      ],
+      "dietary": [],
+      "note": "The classic docent-led architecture cruise on the Chicago River. Seasonal, so check dates.",
+      "reviewLinks": [],
+      "placeId": "ChIJy0ULzq4sDogRdY17hBdGy5A"
+    },
+    {
+      "name": "Millennium Park",
+      "query": "Millennium Park Chicago",
+      "area": "Downtown / The Loop",
+      "kind": "sight",
+      "cuisine": "Park",
+      "price": "",
+      "tags": [
+        "Lakefront & parks",
+        "Architecture",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Home of Cloud Gate (the Bean) and Crown Fountain, with skating in winter.",
+      "reviewLinks": [],
+      "placeId": "ChIJA5xPiqYsDogRBBCptdwsGEQ"
+    },
+    {
+      "name": "Skydeck Chicago",
+      "query": "Skydeck Chicago Willis Tower",
+      "area": "Downtown / The Loop",
+      "kind": "sight",
+      "cuisine": "Observation deck",
+      "price": "",
+      "tags": [
+        "Architecture",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Glass ledges 103 floors up in Willis Tower.",
+      "reviewLinks": [],
+      "placeId": "ChIJu_tp4r4sDogR_dRFCX8wCc8"
+    },
+    {
+      "name": "Field Museum",
+      "query": "Field Museum Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "sight",
+      "cuisine": "Natural history museum",
+      "price": "",
+      "tags": [
+        "Art & museums",
+        "Family & kids",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Natural history museum on the Museum Campus, home to SUE the T. rex.",
+      "reviewLinks": [],
+      "placeId": "ChIJV0AwM30rDogR2sd-X0cgErU"
+    },
+    {
+      "name": "Shedd Aquarium",
+      "query": "Shedd Aquarium Chicago",
+      "area": "South Loop, Chinatown & Pilsen",
+      "kind": "sight",
+      "cuisine": "Aquarium",
+      "price": "",
+      "tags": [
+        "Family & kids",
+        "Lakefront & parks"
+      ],
+      "dietary": [],
+      "note": "Lakefront aquarium on the Museum Campus. Book timed tickets ahead.",
+      "reviewLinks": [],
+      "placeId": "ChIJ-XW3X2MrDogR3_tQ3-OdBTI"
+    },
+    {
+      "name": "Museum of Science and Industry",
+      "query": "Museum of Science and Industry Chicago",
+      "area": "Hyde Park & South Side",
+      "kind": "sight",
+      "cuisine": "Science museum",
+      "price": "",
+      "tags": [
+        "Family & kids",
+        "Art & museums",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Huge hands-on science museum with a real WWII U-boat inside.",
+      "reviewLinks": [],
+      "placeId": "ChIJHd8BYAopDogRBuMXc6oszA8"
+    },
+    {
+      "name": "Lincoln Park Zoo",
+      "query": "Lincoln Park Zoo Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "sight",
+      "cuisine": "Zoo",
+      "price": "",
+      "tags": [
+        "Family & kids",
+        "Lakefront & parks"
+      ],
+      "dietary": [],
+      "note": "Free lakeside zoo; the ZooLights display runs in winter.",
+      "reviewLinks": [],
+      "placeId": "ChIJB5o6CWvTD4gR25QC-QbMQAk"
+    },
+    {
+      "name": "Garfield Park Conservatory",
+      "query": "Garfield Park Conservatory Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "sight",
+      "cuisine": "Indoor gardens",
+      "price": "",
+      "tags": [
+        "Lakefront & parks",
+        "Family & kids",
+        "Hidden gems"
+      ],
+      "dietary": [],
+      "note": "Free indoor gardens and greenhouses, a warm escape on cold days.",
+      "reviewLinks": [],
+      "placeId": "ChIJaQUY87cyDogRqoNIaIN0IdI"
+    },
+    {
+      "name": "The 606",
+      "query": "The 606 Bloomingdale Trail Chicago",
+      "area": "Wicker Park, Bucktown & Logan Square",
+      "kind": "sight",
+      "cuisine": "Elevated trail",
+      "price": "",
+      "tags": [
+        "Lakefront & parks"
+      ],
+      "dietary": [],
+      "note": "Elevated former rail line turned walking and biking trail through Wicker Park and Bucktown.",
+      "reviewLinks": [],
+      "placeId": "ChIJQ95T5D7ND4gRdXmCXaTpdss"
+    },
+    {
+      "name": "Wrigley Field",
+      "query": "Wrigley Field Chicago",
+      "area": "Lincoln Park & Lakeview",
+      "kind": "sight",
+      "cuisine": "Ballpark",
+      "price": "",
+      "tags": [
+        "Sports",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Historic Cubs ballpark. Games in season; check tour availability the rest of the year.",
+      "reviewLinks": [],
+      "placeId": "ChIJId-a5bLTD4gRRtbdduE-6hw"
+    },
+    {
+      "name": "Frank Lloyd Wright Home and Studio",
+      "query": "Frank Lloyd Wright Home and Studio Oak Park",
+      "area": "Western suburbs (Oak Park, Naperville, Hinsdale)",
+      "kind": "sight",
+      "cuisine": "Historic house",
+      "price": "",
+      "tags": [
+        "Architecture",
+        "History"
+      ],
+      "dietary": [],
+      "note": "Wright's own home and studio in Oak Park; take the guided tour.",
+      "reviewLinks": [],
+      "placeId": "ChIJ3-7n58s0DogRje0JbyVFEYA"
+    },
+    {
+      "name": "Morton Arboretum",
+      "query": "Morton Arboretum Lisle",
+      "area": "Western suburbs (Oak Park, Naperville, Hinsdale)",
+      "kind": "sight",
+      "cuisine": "Arboretum",
+      "price": "",
+      "tags": [
+        "Lakefront & parks",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Miles of trails and big outdoor sculptures; a winter light show runs around the holidays.",
+      "reviewLinks": [],
+      "placeId": "ChIJlQ2TJmRRDogRNMMI075Bh_c"
+    },
+    {
+      "name": "Brookfield Zoo Chicago",
+      "query": "Brookfield Zoo Chicago Brookfield",
+      "area": "Western suburbs (Oak Park, Naperville, Hinsdale)",
+      "kind": "sight",
+      "cuisine": "Zoo",
+      "price": "",
+      "tags": [
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Large suburban zoo with indoor exhibits for cold days.",
+      "reviewLinks": [],
+      "placeId": "ChIJL-_gtOk1DogRlc9I1l-jYBs"
+    },
+    {
+      "name": "Chicago Botanic Garden",
+      "query": "Chicago Botanic Garden Glencoe",
+      "area": "North Shore (Evanston, Wilmette, Highland Park)",
+      "kind": "sight",
+      "cuisine": "Botanic garden",
+      "price": "",
+      "tags": [
+        "Lakefront & parks",
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Sprawling gardens on the North Shore with seasonal displays all year.",
+      "reviewLinks": [],
+      "placeId": "ChIJ-VSaNEPBD4gRKyqG8-_zd5Y"
+    },
+    {
+      "name": "Medieval Times Dinner & Tournament",
+      "query": "Medieval Times Schaumburg",
+      "area": "Northwest suburbs (Schaumburg, Arlington Heights, Vernon Hills)",
+      "kind": "activity",
+      "cuisine": "Dinner show",
+      "price": "$$$",
+      "tags": [
+        "Family & kids"
+      ],
+      "dietary": [],
+      "note": "Dinner-and-jousting show that kids remember for years.",
+      "reviewLinks": [],
+      "placeId": "ChIJk7J-KPelD4gRmU60ykFhjbc"
+    },
+    {
+      "name": "Tarra",
+      "query": "Tarra Thai restaurant River North Chicago",
+      "area": "River North & Streeterville",
+      "kind": "food",
+      "cuisine": "Upscale Thai",
+      "price": "$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [],
+      "note": "Newer upscale Thai spot in River North; a polished take on Thai for a night out.",
+      "reviewLinks": [],
+      "placeId": "ChIJwbK0BwAtDogR1geUzkgZhkM"
+    },
+    {
+      "name": "Aba",
+      "query": "Aba 302 N Green St Chicago",
+      "area": "West Loop & Fulton Market",
+      "kind": "food",
+      "cuisine": "Mediterranean",
+      "price": "$$$",
+      "tags": [
+        "Food & drink",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Mediterranean with a California twist in a plant-filled Fulton Market space; built for sharing.",
+      "reviewLinks": [],
+      "placeId": "ChIJHy_uxjQtDogREgbDgcjizn8"
+    },
+    {
+      "name": "Bavette's Bar & Boeuf",
+      "query": "Bavette's Bar & Boeuf 218 W Kinzie St Chicago",
+      "area": "River North & Streeterville",
+      "kind": "food",
+      "cuisine": "Steakhouse",
+      "price": "$$$$",
+      "tags": [
+        "Food & drink",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Moody, vintage-feeling steakhouse; a go-to for a celebration dinner. Book well ahead.",
+      "reviewLinks": [],
+      "placeId": "ChIJyauRlLYsDogRE_Hnbxx7V8E"
+    },
+    {
+      "name": "Nadu",
+      "query": "Nadu restaurant Chicago",
+      "area": "Other Chicago neighborhoods",
+      "kind": "food",
+      "cuisine": "Modern Indian",
+      "price": "$$$",
+      "tags": [
+        "Food & drink",
+        "Hidden gems"
+      ],
+      "dietary": [
+        "Vegetarian"
+      ],
+      "note": "Newer modern Indian restaurant that's been getting best-new-restaurant attention.",
+      "reviewLinks": [],
+      "placeId": "ChIJtXs1ES3TD4gRADuqrhc6xC4"
+    },
+    {
+      "name": "Torali",
+      "query": "Torali Ritz-Carlton Chicago",
+      "area": "River North & Streeterville",
+      "kind": "food",
+      "cuisine": "Italian",
+      "price": "$$$$",
+      "tags": [
+        "Food & drink"
+      ],
+      "dietary": [],
+      "note": "Italian dining room at the Ritz-Carlton; a special-occasion pick.",
+      "reviewLinks": [],
+      "placeId": "ChIJlZLFZFTTD4gRDo1I1XKfGM4"
+    },
+    {
+      "name": "Beatnik On The River",
+      "query": "Beatnik On The River Chicago Riverwalk",
+      "area": "Downtown / The Loop",
+      "kind": "food",
+      "cuisine": "Mediterranean-inspired",
+      "price": "$$$",
+      "tags": [
+        "Food & drink",
+        "Nightlife"
+      ],
+      "dietary": [],
+      "note": "Riverwalk restaurant with lush decor, shareable plates and cocktails; great for date night.",
+      "reviewLinks": [],
+      "placeId": "ChIJS0kqaTItDogRXIgU7nCVHKQ"
+    }
+  ]
+}
